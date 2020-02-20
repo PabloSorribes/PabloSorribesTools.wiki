@@ -8,6 +8,7 @@ A condensed version of how to do all the setup steps
 - [Fixing references for the Assembly Definition files](https://github.com/PabloSorribes/PabloSorribesTools/wiki/tl;dr-Creating,-developing-&-releasing-Packages#fixing-references-for-the-assembly-definition-files)
 - [Adding your packages as dependecies in your work-projects](https://github.com/PabloSorribes/PabloSorribesTools/wiki/tl;dr-Creating,-developing-&-releasing-Packages#adding-your-packages-as-dependecies-in-your-work-projects)
 - [Nested Dependencies (aka Indirect Dependencies)](https://github.com/PabloSorribes/PabloSorribesTools/wiki/tl;dr-Creating,-developing-&-releasing-Packages#nested-dependencies-aka-indirect-dependencies)
+- [Removing a Submodule](https://github.com/PabloSorribes/PabloSorribesTools/wiki/tl%3Bdr-Creating%2C-developing-%26-releasing-Packages/_edit#removing-a-submodule)
 
 # Setup the Package Development System
 - Clone the [Master Project](https://github.com/OutHereVR/OutHereSuperTools "OutHereSuperTools")
@@ -102,6 +103,21 @@ For more info on each step, follow the [Full Tutorial Section](https://github.co
 ```
 - The [UPM](https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.html "Unity Package Manager") should download a local copy of `com.outhere.test`.
 
+---
+
+# Removing a SubModule
+Source: https://gist.github.com/myusuf3/7f645819ded92bda6677
+
+**To remove a submodule you need to:**
+- Delete the relevant section from the .gitmodules file.
+- Stage the .gitmodules changes: 
+    ```git add .gitmodules```
+- Delete the relevant section from .git/config.
+- Run `git rm --cached path_to_submodule` (no trailing slash).
+- Run `git rm -rf .git/modules/path_to_submodule` (no trailing slash).
+- Commit `git commit -m "Removed submodule SubModuleName"`
+- Delete the now untracked submodule files 
+    `git rm -rf path_to_submodule`
 ---
 
 For more info on each step, follow the [Full Tutorial Section](https://github.com/PabloSorribes/PabloSorribesTools/wiki/The-Complete-Guide-(with-explanations-and-how-to's)#nested-dependencies---adding-dependencies-in-your-package-to-other-packages).

@@ -8,7 +8,7 @@ A condensed version of how to do all the setup steps
 - [Fixing references for the Assembly Definition files](https://github.com/PabloSorribes/PabloSorribesTools/wiki/tl;dr-Creating,-developing-&-releasing-Packages#fixing-references-for-the-assembly-definition-files)
 - [Adding your packages as dependecies in your work-projects](https://github.com/PabloSorribes/PabloSorribesTools/wiki/tl;dr-Creating,-developing-&-releasing-Packages#adding-your-packages-as-dependecies-in-your-work-projects)
 - [Nested Dependencies (aka Indirect Dependencies)](https://github.com/PabloSorribes/PabloSorribesTools/wiki/tl;dr-Creating,-developing-&-releasing-Packages#nested-dependencies-aka-indirect-dependencies)
-- [Removing a Submodule](https://github.com/PabloSorribes/PabloSorribesTools/wiki/tl%3Bdr-Creating%2C-developing-%26-releasing-Packages/_edit#removing-a-submodule)
+- [Removing a Submodule](https://github.com/PabloSorribes/PabloSorribesTools/wiki/tl%3Bdr-Creating%2C-developing-%26-releasing-Packages/#removing-a-submodule)
 
 # Setup the Package Development System
 - Clone the [Master Project](https://github.com/OutHereVR/OutHereSuperTools "OutHereSuperTools")
